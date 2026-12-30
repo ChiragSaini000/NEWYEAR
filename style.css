@@ -1,0 +1,91 @@
+
+:root {
+    --sky: #12104a;
+    --glow: #3a1f72;
+    --gold: #ffd166;
+    --pink: #ff5d8f;
+    --text: #fff8ea;
+
+    color-scheme: dark;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    background: var(--sky);
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text);
+    font-family: Nunito, system-ui, sans-serif;
+    background: radial-gradient(
+        circle at 50% 110%,
+        var(--glow),
+        var(--sky) 70%
+    );
+}
+
+canvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+main {
+    position: relative;
+    padding: 24px;
+    pointer-events: none;
+}
+
+h1 {
+    margin: 0;
+    font-family: Fraunces, Georgia, serif;
+    font-size: clamp(2.4rem, 9vw, 4.5rem);
+    line-height: 1.05;
+}
+
+.year {
+    display: block;
+    font-size: clamp(6rem, 30vw, 15rem);
+    color: var(--gold);
+    text-shadow: 0 6px 0 var(--pink);
+}
+
+p {
+    font-size: 1.15rem;
+    max-width: 30ch;
+    margin: 20px auto;
+    line-height: 1.6;
+}
+
+#count {
+    font-weight: 800;
+    color: var(--gold);
+    min-height: 1.6em;
+    font-variant-numeric: tabular-nums;
+}
+
+button {
+    pointer-events: auto;
+    font: 800 1.05rem Nunito, system-ui, sans-serif;
+    background: var(--pink);
+    color: #1b0730;
+    border: 0;
+    border-radius: 99px;
+    padding: 14px 28px;
+    cursor: pointer;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
