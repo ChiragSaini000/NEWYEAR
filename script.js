@@ -106,16 +106,16 @@ document.getElementById('b').onclick = () => {
 };
 
 // New Year countdown
-const end = new Date(2027, 0, 1);
+//const end = new Date(2027, 0, 1);
 
-function tick() {
-    const s = Math.floor((end - Date.now()) / 1000);
-    const el = document.getElementById('count');
+//function tick() {
+    //const s = Math.floor((end - Date.now()) / 1000);
+  //  const el = document.getElementById('count');
 
-    el.textContent = s > 0
-        ? `⏳ ${Math.floor(s / 86400)}d ${Math.floor(s / 3600) % 24}h ${Math.floor(s / 60) % 60}m ${s % 60}s to midnight`
-        : '🎆 2027 is here! 🎆';
-}
+    //el.textContent = s > 0
+      //  ? `⏳ ${Math.floor(s / 86400)}d ${Math.floor(s / 3600) % 24}h ${Math.floor(s / 60) % 60}m ${s % 60}s to midnight`
+        //: '🎆 2027 is here! 🎆';
+//}
 
 tick();
 setInterval(tick, 1000);
